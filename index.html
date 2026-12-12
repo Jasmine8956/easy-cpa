@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F6F1E7">
+  <title>Easy CPA · 学习工作台</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+  <div class="offline-banner" id="offline-banner" hidden>已离线，数据仍保存在本机</div>
+
+  <header class="topbar" id="topbar" aria-label="今日概览">
+    <!-- Task 6: 问候 / 日期 / 连续打卡 / 考试倒计时 由 ui/today.js 注入 -->
+  </header>
+
+  <main id="main">
+    <section data-view="today" class="view is-active" id="view-today"></section>
+    <section data-view="stats" class="view" id="view-stats"></section>
+    <section data-view="mistakes" class="view" id="view-mistakes"></section>
+    <section data-view="notes" class="view" id="view-notes"></section>
+    <section data-view="settings" class="view" id="view-settings"></section>
+  </main>
+
+  <nav class="tabbar" aria-label="主导航">
+    <a href="#today" class="tab is-active"><span class="tab-ic" aria-hidden="true"></span><span>今日</span></a>
+    <a href="#stats" class="tab"><span class="tab-ic" aria-hidden="true"></span><span>统计</span></a>
+    <a href="#mistakes" class="tab"><span class="tab-ic" aria-hidden="true"></span><span>错题</span></a>
+    <a href="#notes" class="tab"><span class="tab-ic" aria-hidden="true"></span><span>便签</span></a>
+    <a href="#settings" class="tab"><span class="tab-ic" aria-hidden="true"></span><span>设置</span></a>
+  </nav>
+
+  <aside class="rail" aria-label="侧边导航">
+    <a href="#today" class="rail-ic is-active" aria-label="今日"></a>
+    <a href="#stats" class="rail-ic" aria-label="统计"></a>
+    <a href="#mistakes" class="rail-ic" aria-label="错题"></a>
+    <a href="#notes" class="rail-ic" aria-label="便签"></a>
+    <a href="#settings" class="rail-ic" aria-label="设置"></a>
+  </aside>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
